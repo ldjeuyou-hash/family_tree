@@ -40,7 +40,7 @@ below means whatever you've put in `static/data/` in your own copy.
   live demo with `npm run deploy:demo` (builds with `BASE_PATH=/family-tree`
   and pushes to `gh-pages`). Template-only: it doesn't apply to
   `olsson-family-tree`.
-- `python3 scripts/validate_dataset.py --dir static/data` checks
+- `python scripts/validate_dataset.py --dir static/data` checks
   referential integrity (orphan references, duplicate family records,
   missing image files, unflagged birth-date collisions, birth places
   missing from `places.json`) — run it after
@@ -57,7 +57,7 @@ below means whatever you've put in `static/data/` in your own copy.
   (`.claude/skills/add-data/SKILL.md`).
 - To find patterns worth calling out in the dataset, use the `analyze-data`
   skill (`.claude/skills/analyze-data/SKILL.md`; `add-data` offers it after
-  each import). It runs `python3 scripts/analyze_dataset.py` and writes
+  each import). It runs `python scripts/analyze_dataset.py` and writes
   `static/data/insights.md` — user-owned data, like the rest of
   `static/data/`.
 
