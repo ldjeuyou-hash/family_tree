@@ -1,0 +1,418 @@
+[
+  {
+    "id": "F0001",
+    "partners": ["P0001", "P0002"],
+    "children": ["P0003", "P0004", "P0005", "P0006"],
+    "marriage": { "date": "1924-01-01", "place": "Bandjoun, Cameroon", "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0002",
+    "partners": ["P0007", "P0008"],
+    "children": ["P0009"],
+    "marriage": { "date": "1940-05-11", "place": "Batie, Cameroon", "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0003",
+    "partners": ["P0004", "P0009"],
+    "children": ["P0010", "P0011"],
+    "marriage": { "date": "1925-01-20", "place": "Batie, Cameroon", "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0004",
+    "partners": ["P0010", "P0047"],
+    "children": ["P0059", "P0057", "P0060", "P0064", "P0065", "P0066"],
+    "marriage": { "date": "1934-05-11", "place": "Batie, Cameroon", "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0005",
+    "partners": ["P0010", "P0013"],
+    "children": ["P0014", "P0015"],
+    "marriage": { "date": "1957-05-11", "place": "Batie, Cameroon", "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0006",
+    "partners": ["P0014", "P0016"],
+    "children": ["P0022", "P0023", "P0024", "P0025", "P0026", "P0027", "P0028", "P0029", "P0030", "P0031"],
+    "marriage": { "date": "1974-05-11", "place": "Bandjoun, Cameroon", "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0007",
+    "partners": ["P0015", "P0017"],
+    "children": ["P0032", "P0033", "P0034", "P0035", "P0036", "P0037", "P0038", "P0039"],
+    "marriage": { "date": "1974-05-11", "place": "Bandjoun, Cameroon", "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0008",
+    "partners": ["P0010", "P0012"],
+    "children": ["P0018", "P0020"],
+    "marriage": { "date": "1930-05-11", "place": "Bandjoun, Cameroon", "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0009",
+    "partners": ["P0018", "P0019"],
+    "children": ["P0040", "P0041", "P0042", "P0043", "P0044", "P0045", "P0046"],
+    "marriage": { "date": "1935-04-11", "place": "Bandjoun, Cameroon", "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0010",
+    "partners": ["P0020", "P0021"],
+    "children": ["P0048", "P0049", "P0050", "P0051", "P0052", "P0053", "P0054", "P0055", "P0056"],
+    "marriage": { "date": "1940-04-11", "place": "Bandjoun, Cameroon", "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0011",
+    "partners": ["P0059", "P0061"],
+    "children": ["P0076", "P0077", "P0078", "P0079", "P0080", "P0081"],
+    "marriage": { "date": "1970-04-11", "place": "Batie, Cameroon", "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0012",
+    "partners": ["P0062", "P0063"],
+    "children": ["P0061"],
+    "marriage": { "date": "1970-06-11", "place": "Batie, Cameroon", "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0013",
+    "partners": ["P0057", "P0058"],
+    "children": ["P0070", "P0071", "P0072", "P0073", "P0074", "P0075"],
+    "marriage": { "date": "1970-06-11", "place": "Batie, Cameroon", "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0014",
+    "partners": ["P0060", "P0082"],
+    "children": ["P0084"],
+    "marriage": { "date": "1980-06-11", "place": "Batie, Cameroon", "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0014",
+    "partners": ["P0060", "P0083"],
+    "children": ["P0085", "P0086", "P0087"],
+    "marriage": { "date": "1971-06-11", "place": "Batie, Cameroon", "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0015",
+    "partners": ["P0060", "P0088"],
+    "children": ["P0089", "P0090", "P0091", "P0092"],
+    "marriage": { "date": "1971-06-11", "place": "Batie, Cameroon", "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0016",
+    "partners": ["P0064", "P0093"],
+    "children": ["P0095", "P0096", "P0097", "P0098", "P0099", "P0100", "P0101", "P0102"],
+    "marriage": { "date": "1950-06-11", "place": "Batie, Cameroon", "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0017",
+    "partners": ["P0064", "P0094"],
+    "children": ["P0103", "P0104", "P0105", "P0106", "P0107", "P0108", "P0109", "P0110", "P0111"],
+    "marriage": { "date": "1955-06-11", "place": "Batie, Cameroon", "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0018",
+    "partners": ["P0103", "P0112"],
+    "children": ["P0113"],
+    "marriage": { "date": "1990-06-11", "place": "Batie, Cameroon", "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0019",
+    "partners": ["P0113", "P0114"],
+    "children": ["P0115", "P0116", "P0117", "P0118"],
+    "marriage": { "date": "1990-06-11", "place": "Batie, Cameroon", "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0020",
+    "partners": ["P0103", "P0119"],
+    "children": ["P0120"],
+    "marriage": { "date": "1990-06-11", "place": "Douala, Cameroon", "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0021",
+    "partners": ["P0120", "P0124"],
+    "children": ["P0121"],
+    "marriage": { "date": "1990-06-11", "place": "Douala, Cameroon", "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0022",
+    "partners": ["P0121", "P0122"],
+    "children": ["P0123"],
+    "marriage": { "date": null, "place": null, "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0023",
+    "partners": ["P0104", "P0125"],
+    "children": ["P0126", "P0127", "P0128", "P0129", "P0130"],
+    "marriage": { "date": "1980-03-29", "place": "Yaounde, Cameroon", "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0024",
+    "partners": ["P0131", "P0127"],
+    "children": ["P0132", "P0133"],
+    "marriage": { "date": null, "place": null, "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0025",
+    "partners": ["P0134", "P0128"],
+    "children": ["P0135", "P0136", "P0137", "P0233"],
+    "marriage": { "date": null, "place": null, "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0026",
+    "partners": ["P0138", "P0105"],
+    "children": ["P0140", "P0141", "P0142", "P0143", "P0144", "P0145", "P0146"],
+    "marriage": { "date": null, "place": null, "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0027",
+    "partners": ["P0140", "P0147"],
+    "children": ["P0148", "P0149", "P0150", "P0151", "P0152"],
+    "marriage": { "date": "1993-02-01", "place": "Melong, Cameroon", "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0028",
+    "partners": ["P0141", "P0153"],
+    "children": ["P0154"],
+    "marriage": { "date": null, "place": null, "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0029",
+    "partners": ["P0141", "P0155"],
+    "children": ["P0156", "P0157"],
+    "marriage": { "date": "2000-03-01", "place": null, "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0030",
+    "partners": ["P0158", "P0142"],
+    "children": ["P0159", "P0160", "P0227"],
+    "marriage": { "date": "2000-02-01", "place": null, "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0031",
+    "partners": ["P0161", "P0145"],
+    "children": ["P0162", "P0163"],
+    "marriage": { "date": "20003-02-01", "place": null, "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0032",
+    "partners": ["P0106", "P0164"],
+    "children": ["P0165", "P0166", "P0167", "P0168", "P0169", "P0170"],
+    "marriage": { "date": "1990-02-01", "place": null, "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0033",
+    "partners": ["P0171", "P0165"],
+    "children": ["P0172", "P0173"],
+    "marriage": { "date": "1994-02-01", "place": null, "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0034",
+    "partners": ["P0174", "P0168"],
+    "children": ["P0175", "P0176", "P0177"],
+    "marriage": { "date": "1994-02-01", "place": null, "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0035",
+    "partners": ["P0178", "P0170"],
+    "children": ["P0179", "P0180", "P0181"],
+    "marriage": { "date": "2015-02-01", "place": null, "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0036",
+    "partners": ["P0107", "P0182"],
+    "children": ["P0185", "P0186", "P0187"],
+    "marriage": { "date": "1990-03-01", "place": null, "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0037",
+    "partners": ["P0107", "P0183"],
+    "children": ["P0184"],
+    "marriage": { "date": null, "place": null, "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0038",
+    "partners": ["P0185", "P0189"],
+    "children": ["P0191", "P0190"],
+    "marriage": { "date": null, "place": null, "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0039",
+    "partners": ["P0185", "P0192"],
+    "children": ["P0193"],
+    "marriage": { "date": null, "place": null, "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0040",
+    "partners": ["P0188", "P0186"],
+    "children": [],
+    "marriage": { "date": "2007-09-01", "place": null, "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0041",
+    "partners": ["P0196", "P0187"],
+    "children": ["P0197", "P0198", "P0199"],
+    "marriage": { "date": "2008-02-01", "place": null, "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0042",
+    "partners": ["P0200", "P0108"],
+    "children": ["P0202", "P0203", "P0204", "P0205", "P0206", "P0207"],
+    "marriage": { "date": "2001-09-01", "place": null, "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0043",
+    "partners": ["P0201", "P0203"],
+    "children": ["P0208", "P0209"],
+    "marriage": { "date": "2010-09-01", "place": null, "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0044",
+    "partners": ["P0204", "P0210"],
+    "children": ["P0211", "P0212"],
+    "marriage": { "date": "2018-09-01", "place": null, "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0045",
+    "partners": ["P0213", "P0206"],
+    "children": ["P0214", "P0215"],
+    "marriage": { "date": "2021-09-01", "place": null, "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0046",
+    "partners": ["P0216", "P0109"],
+    "children": ["P0217", "P0218", "P0219"],
+    "marriage": { "date": "1999-04-01", "place": null, "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0047",
+    "partners": ["P0220", "P0111"],
+    "children": ["P0221", "P0222", "P0223"],
+    "marriage": { "date": "1999-04-01", "place": null, "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0048",
+    "partners": ["P0224", "P0111"],
+    "children": ["P0225", "P0228"],
+    "marriage": { "date": null, "place": null, "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0050",
+    "partners": ["P0184", "P0229"],
+    "children": ["P0230",  "P0231",  "P0234"],
+    "marriage": { "date": "1999-04-01", "place": null, "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0051",
+    "partners": ["P0129", "P0235"],
+    "children": ["P0236"],
+    "marriage": { "date": null, "place": null, "type": "gift" },
+    "sources": [],
+    "notes": ""
+  },
+  {
+    "id": "F0052",
+    "partners": ["P0185", "P0237"],
+    "children": ["P0195"],
+    "marriage": { "date": null, "place": null, "type": "gift" },
+    "sources": [],
+    "notes": ""
+  }
+]

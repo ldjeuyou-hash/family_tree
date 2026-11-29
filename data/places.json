@@ -1,0 +1,77 @@
+{
+  "Stockholm, Sweden": {
+    "lat": 59.33,
+    "lng": 18.07,
+    "status": "manual"
+  },
+  "Uppsala, Sweden": {
+    "lat": 59.86,
+    "lng": 17.64,
+    "status": "manual"
+  },
+  "Väster, Sweden": {
+    "lat": 59.61,
+    "lng": 16.55,
+    "status": "manual"
+  },
+  "Åby, Sweden": {
+    "lat": 58.67,
+    "lng": 16.19,
+    "status": "manual"
+  },
+  "Bandjoun, Cameroon": {
+    "lat": 5.3748573,
+    "lng": 10.4121552,
+    "status": "auto"
+  },
+  "Batié, Cameroon": {
+    "lat": 5.3134898,
+    "lng": 10.3241571,
+    "status": "auto"
+  },
+  "Batie, Cameroon": {
+    "lat": 5.3134898,
+    "lng": 10.3241571,
+    "status": "auto"
+  },
+  "Yaounde, Cameroon": {
+    "lat": 3.8689867,
+    "lng": 11.5213344,
+    "status": "auto"
+  },
+  "Douala, Cameroon": {
+    "lat": 4.0429389,
+    "lng": 9.7062018,
+    "status": "auto"
+  },
+  "Melong, Cameroon": {
+    "lat": 5.121582,
+    "lng": 9.949155,
+    "status": "auto"
+  },
+  "Bafoussam, Cameroon": {
+    "lat": 5.4758844,
+    "lng": 10.4217852,
+    "status": "auto"
+  },
+  "Bafia, Cameroon": {
+    "lat": 4.3536202,
+    "lng": 9.3171899,
+    "status": "auto"
+  },
+  "Bertoua, Cameroon": {
+    "lat": 4.5776155,
+    "lng": 13.6843792,
+    "status": "auto"
+  },
+  "Paris, France": {
+    "lat": 48.8588897,
+    "lng": 2.320041,
+    "status": "auto"
+  },
+  "Montreal, Canada": {
+    "lat": 45.5031824,
+    "lng": -73.5698065,
+    "status": "auto"
+  }
+}
