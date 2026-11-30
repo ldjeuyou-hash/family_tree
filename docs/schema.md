@@ -47,7 +47,7 @@
 {
   "id": "P0001",
   "names": [ {"value": "Jane Doe", "type": "birth", "source_id": "S001"} ],
-  "sex": "M | F | null",
+  "sex": "M | F | H | null",
   "birth": {"date": "YYYY-MM-DD or null", "year": "YYYY or null", "place": "string or null", "source_id": "S00x or null"},
   "death": {"date": ..., "year": ..., "place": ..., "age_at_death": int|null, "source_id": "S00x or null"},
   "occupation": ["Farmer"],
@@ -58,6 +58,9 @@
   "status": "confirmed | tentative"
 }
 ```
+
+`sex: "H"` gives the person's tree card a green fill. Other sex values keep
+their existing card colors.
 
 `links` is optional: external web pages about the person, shown as clickable
 links (opening in a new tab) in the person panel. Only `http(s)` URLs are

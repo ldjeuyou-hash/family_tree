@@ -14,6 +14,7 @@ const chart = vi.hoisted(() => {
   return {
     setSingleParentEmptyCard: vi.fn(),
     setCardHtml: vi.fn(() => card),
+    store: { getTree: vi.fn(() => ({ data: [] })) },
     setProgenyDepth: vi.fn(),
     setAncestryDepth: vi.fn(),
     setDuplicateBranchToggle: vi.fn(),
@@ -60,5 +61,21 @@ describe('TreeView repeated-ancestor collapsing', () => {
     await tick();
     expect(chart.setDuplicateBranchToggle).toHaveBeenLastCalledWith(true);
     expect(chart.updateTree.mock.calls.length).toBeGreaterThan(renders);
+  });
+
+  it('marks H cards with the custom card class', () => {
+    render(TreeView, { props: props() });
+    const cardApi = chart.setCardHtml.mock.results[0].value;
+    const onCardUpdate = cardApi.setOnCardUpdate.mock.calls[0][0];
+    const cardElement = { classList: { toggle: vi.fn() }, appendChild: vi.fn() };
+    const cardContainer = {
+      querySelector: vi.fn((selector) => (selector === '.depth-expand-btn' ? null : cardElement))
+    };
+
+    onCardUpdate.call(cardContainer, {
+      data: { data: { gender: 'H' }, rels: { parents: [], children: [] } }
+    });
+
+    expect(cardElement.classList.toggle).toHaveBeenCalledWith('card-h', true);
   });
 });

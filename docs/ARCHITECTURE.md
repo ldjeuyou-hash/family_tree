@@ -308,8 +308,8 @@ Inter Google Font (linked in `src/app.html`). `family-chart`'s own dark-theme CS
 block, along with card border colors and connector-line stroke color —
 all family-chart-specific theming stays inside that one component to
 preserve the renderer seam (see below). Male/female/genderless card
-colors were chosen to meet WCAG AA contrast (4.5:1) against the card
-background. The whole `.tree-view` container also disables text
+colors and the green fill for `sex: "H"` were chosen to meet WCAG AA
+contrast (4.5:1) against the card background. The whole `.tree-view` container also disables text
 selection and the mobile long-press callout (`user-select: none`,
 `-webkit-touch-callout: none`) — cards are tap targets for navigation,
 not text, and without this a tap-and-drag while panning on a touchscreen

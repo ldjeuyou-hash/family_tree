@@ -42,6 +42,14 @@ describe('toFamilyChartNodes', () => {
     const p7 = byId.get('P7');
     expect(p7.data.gender).toBeUndefined();
   });
+
+  it('passes sex H through as the chart gender', () => {
+    const peopleById = new Map(model.peopleById);
+    peopleById.set('P7', { ...peopleById.get('P7'), sex: 'H' });
+    const hPerson = toFamilyChartNodes({ ...model, peopleById }).find((node) => node.id === 'P7');
+
+    expect(hPerson.data.gender).toBe('H');
+  });
 });
 
 describe('linkGroupKey', () => {

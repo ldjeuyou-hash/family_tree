@@ -2,7 +2,7 @@
   {
     "id": "P0001",
     "names": [{ "value": "Fo Kamga", "type": "birth", "source_id": null }],
-    "sex": "M",
+    "sex": "H",
     "birth": { "date": "1901-01-01", "year": null, "place": "Bandjoun, Cameroon", "source_id": null },
     "death": { "date": "1952-01-01", "year": null, "place": null, "age_at_death": 49, "source_id": null },
     "occupation": ["Chef Bandjoun"],
@@ -102,7 +102,7 @@
     "names": [
       { "value": "Fo KEMGANHALÉ", "type": "birth", "source_id": null }
     ],
-    "sex": "M",
+    "sex": "H",
     "birth": { "date": "1958-04-18", "year": null, "place": "Batié, Cameroon", "source_id": null },
     "death": { "date": null, "year": null, "place": null, "age_at_death": null, "source_id": null },
     "occupation": [],
@@ -116,7 +116,7 @@
     "names": [
       { "value": "TEKHEU/TAGNE FOKOU", "type": "birth", "source_id": null }
     ],
-    "sex": "M",
+    "sex": "H",
     "birth": { "date": "1975-03-01", "year": null, "place": "Batié, Cameroon", "source_id": null },
     "death": { "date": null, "year": null, "place": null, "age_at_death": null, "source_id": null },
     "occupation": [],
@@ -900,7 +900,7 @@
     "names": [
       { "value": "KENMOE FOKOU", "type": "birth", "source_id": null }
     ],
-    "sex": "M",
+    "sex": "H",
     "birth": { "date": "1973-01-07", "year": null, "place": "Batie, Cameroon", "source_id": null },
     "death": { "date": null, "year": null, "place": null, "age_at_death": null, "source_id": null },
     "occupation": [],
@@ -1558,7 +1558,7 @@
     "names": [
       { "value": "FOKOU Samuel", "type": "birth", "source_id": null }
     ],
-    "sex": "M",
+    "sex": "H",
     "birth": { "date": "1970-03-12", "year": null, "place": "Batie, Cameroon", "source_id": null },
     "death": { "date": null, "year": null, "place": null, "age_at_death": null, "source_id": null },
     "occupation": [],
@@ -3264,7 +3264,7 @@
   {
     "id": "P0235",
     "names": [
-      { "value": "Inconnue", "type": "birth", "source_id": null }
+      { "value": "Tchachoua Vanessa", "type": "birth", "source_id": null }
     ],
     "sex": "F",
     "birth": { "date": "1986-05-10", "year": null, "place": "Paris, France", "source_id": null },
@@ -3278,7 +3278,7 @@
   {
     "id": "P0236",
     "names": [
-      { "value": "Fozeu Nelly", "type": "birth", "source_id": null }
+      { "value": "Tchachoua Fozeu Miafo Nelly", "type": "birth", "source_id": null }
     ],
     "sex": "F",
     "birth": { "date": "2026-11-18", "year": null, "place": "Paris, France", "source_id": null },
