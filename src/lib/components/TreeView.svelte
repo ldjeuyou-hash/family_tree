@@ -131,6 +131,8 @@
       card.setOnCardUpdate(function (d) {
         const existingButton = this.querySelector('.depth-expand-btn');
         if (existingButton) existingButton.remove();
+        const cardElement = this.querySelector('.card');
+        cardElement?.classList.toggle('card-h', d.data.data?.gender === 'H');
         if (d.data.to_add || d.data.unknown || d.data._new_rel_data) return;
         const displayed = new Set(chart.store.getTree().data.map((t) => t.data.id));
         const hidden = (ids) => (ids || []).some((id) => id && !displayed.has(id));
@@ -153,7 +155,7 @@
           e.stopPropagation();
           onExpandDepth(direction);
         });
-        this.querySelector('.card')?.appendChild(button);
+        cardElement?.appendChild(button);
       });
     }
     if (!centerId) return;
@@ -188,6 +190,7 @@
     --female-color: #c69295;
     --male-color: #8aa1b4;
     --genderless-color: #a39b8f;
+    --h-color: #a8c9a2;
     /* Cards are tap targets, not text -- without this, a tap-and-drag on
        mobile (easy to trigger while panning) selects the card's text and
        Chrome/Safari pop up a "search"/"copy" bubble over it. */
@@ -208,6 +211,10 @@
   }
   .tree-view :global(.card-genderless .card-inner) {
     border: 1px solid var(--ink-dim);
+  }
+  .tree-view :global(.card-genderless.card-h .card-inner) {
+    background-color: var(--h-color);
+    border: 1px solid #6a8665;
   }
   .tree-view :global(.link) {
     stroke: var(--ink-dim);

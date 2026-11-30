@@ -31,7 +31,7 @@ export function toFamilyChartNodes(model) {
       'last name': rest.join(' '),
       birthday: formatPartialDate(person.birth)
     };
-    if (person.sex === 'M' || person.sex === 'F') data.gender = person.sex;
+    if (['M', 'F', 'H'].includes(person.sex)) data.gender = person.sex;
 
     nodes.push({ id, data, rels });
   }
